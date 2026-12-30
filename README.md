@@ -10,3 +10,5 @@ Direct download links for all 4 rendered 1080×1920 (9:16), 30 fps Telugu Shorts
 | 4 | **TRI-ZONE-PRO (1-Min Reel)** | 59.00 s | 13 MB | [paisa-paatam-tri-zone-pro.mp4](https://github.com/narendragandarapu3-wq/ai-antigravity-video-skill/raw/rendered-videos/paisa-paatam-tri-zone-pro.mp4) | [cover](https://github.com/narendragandarapu3-wq/ai-antigravity-video-skill/raw/rendered-videos/paisa-paatam-tri-zone-pro-cover.jpg) |
 
 *Note: This orphan branch stores rendered outputs separately so `main` stays lightweight.*
+
+| 5 | **NIFTY 25350 PUT — Typewriter Animation** | 21.80 s | 1.3 MB | [nifty-25350-put-typewriter.mp4](https://github.com/narendragandarapu3-wq/ai-antigravity-video-skill/raw/rendered-videos/nifty-25350-put-typewriter.mp4) | [cover](https://github.com/narendragandarapu3-wq/ai-antigravity-video-skill/raw/rendered-videos/nifty-25350-put-typewriter-cover.jpg) |
