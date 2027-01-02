@@ -1,0 +1,58 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "#0b0d12",
+  "fontFamily": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+  "accentColor": "#f5b841",
+  "fx": {
+    "vignette": 0.42,
+    "grain": 0.035,
+    "particles": 22,
+    "lightLeak": 0.14,
+    "progressBar": true,
+    "letterbox": 0
+  },
+  "scenes": [
+    {
+      "image": "assets/photo1.jpg",
+      "duration": 4.0,
+      "frame": "contain-blur",
+      "camera": "zoom-in",
+      "intensity": 1.0,
+      "focus": [0.5, 0.5],
+      "scrim": "bottom",
+      "grade": { "contrast": 1.05, "saturate": 1.06 },
+      "transition": { "type": "cut", "duration": 0 },
+      "overlays": [
+        {
+          "type": "badge",
+          "text": "FEATURED",
+          "x": 0.5,
+          "y": 0.12,
+          "start": 0.2,
+          "end": 3.7
+        },
+        {
+          "type": "title",
+          "text": "Your Story in *Motion*",
+          "x": 0.5,
+          "y": 0.78,
+          "size": 74,
+          "anim": "mask-reveal",
+          "start": 0.3,
+          "end": 3.8
+        },
+        {
+          "type": "subtitle",
+          "text": "Replace assets/photo1.jpg and edit scenes.json",
+          "x": 0.5,
+          "y": 0.85,
+          "size": 32,
+          "start": 0.55,
+          "end": 3.8
+        }
+      ]
+    }
+  ]
+}
